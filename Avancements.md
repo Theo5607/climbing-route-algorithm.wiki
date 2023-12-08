@@ -16,3 +16,8 @@ solutions :
 -on trouve une autre manière de trouver le chemin optimal
 
 -on utilise une autre fonction d'évaluation d'un mur sans forcement calculer la difficulté du chemin optimal
+
+
+8 decembre apres midi:
+abandon du backtracking original trop raciste a reparer -> theo se lance sur le backtracking avec le graph.
+matthias cook la generation de voie avec un 1er algo glouton
