@@ -8,7 +8,11 @@ pistes d'amelioration : pondérer + la distance
 on essaie de generer des murs / voies avec un algo génétique : 
 problème, la fonction qui permet de trouver le chemin optimal en backtracking est en complexité exponentielle et elle est appelée a répétition durant l'algo génétique.
 solutions : 
+
 -on ameliore la fonction chemin_optimal en backtracking pour qu'elle ait un complexité polynomiale (graph pour limiter les branches a explorer)
+
 -on utilise les versions précédentes, peut etre moins justes mais plus rapides (dijkstra, glouton) pour générer le mur mais on garde le backtracking pour trouver un chemin une fois que la voie final est générée
+
 -on trouve une autre manière de trouver le chemin optimal
+
 -on utilise une autre fonction d'évaluation d'un mur sans forcement calculer la difficulté du chemin optimal
