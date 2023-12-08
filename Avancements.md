@@ -20,4 +20,4 @@ solutions :
 
 8 decembre apres midi:
 abandon du backtracking original trop raciste a reparer -> theo se lance sur le backtracking avec le graph.
-matthias cook la generation de voie avec un 1er algo glouton
+matthias cook la generation de voie avec l'algo genetique
