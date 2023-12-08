@@ -1,3 +1,14 @@
 17 nov :
 test du backtracking sur une voie du cov, l'algo fait des trop gros mouvements
 ![Screenshot from 2023-11-17 11-22-51](https://github.com/Theo5607/climbing-route-algorithm/assets/34627421/2e261b95-7a57-4985-bdf8-6ba99538e225)
+pistes d'amelioration : pondérer + la distance
+
+
+8 dec :
+on essaie de generer des murs / voies avec un algo génétique : 
+problème, la fonction qui permet de trouver le chemin optimal en backtracking est en complexité exponentielle et elle est appelée a répétition durant l'algo génétique.
+solutions : 
+-on ameliore la fonction chemin_optimal en backtracking pour qu'elle ait un complexité polynomiale (graph pour limiter les branches a explorer)
+-on utilise les versions précédentes, peut etre moins justes mais plus rapides (dijkstra, glouton) pour générer le mur mais on garde le backtracking pour trouver un chemin une fois que la voie final est générée
+-on trouve une autre manière de trouver le chemin optimal
+-on utilise une autre fonction d'évaluation d'un mur sans forcement calculer la difficulté du chemin optimal
