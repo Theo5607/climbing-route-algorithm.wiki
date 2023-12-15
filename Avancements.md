@@ -27,3 +27,4 @@ matthias cook la generation de voie avec l'algo genetique
 la partie fusion de l'algo genetique pose probleme
 pour generer des voies implementatition d'une fonction qui cree une voie ou les prises sont ni trop eloignées ni trop proches.
 Autre idée a implementer plus tard : on crée une "courbe" qui défini la direction générale de la voie, ensuite on place des prises le long de cette courbe.
+Il ne reste que la partie backtracking pour les graphes à faire, la génération du graphe est terminée. Reste à améliorer l'heuristique en fonction de l'angle afin de distinguer les poids en fonction de la main droite ou de la main gauche.
