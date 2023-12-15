@@ -22,3 +22,8 @@ solutions :
 abandon du backtracking original trop raciste a reparer -> theo se lance sur le backtracking avec le graph:
  backtracking avec les 2 mains (et les pieds...) plus optimisé car on ne cherche pas les branches de prises inateniables
 matthias cook la generation de voie avec l'algo genetique
+
+15 decembre :
+la partie fusion de l'algo genetique pose probleme
+pour generer des voies implementatition d'une fonction qui cree une voie ou les prises sont ni trop eloignées ni trop proches.
+Autre idée a implementer plus tard : on crée une "courbe" qui défini la direction générale de la voie, ensuite on place des prises le long de cette courbe.
