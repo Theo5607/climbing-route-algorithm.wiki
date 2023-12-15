@@ -19,5 +19,6 @@ solutions :
 
 
 8 decembre apres midi:
-abandon du backtracking original trop raciste a reparer -> theo se lance sur le backtracking avec le graph.
+abandon du backtracking original trop raciste a reparer -> theo se lance sur le backtracking avec le graph:
+ backtracking avec les 2 mains (et les pieds...) plus optimisé car on ne cherche pas les branches de prises inateniables
 matthias cook la generation de voie avec l'algo genetique
