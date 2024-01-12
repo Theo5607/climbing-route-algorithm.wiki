@@ -11,7 +11,7 @@ solutions :
 
 -on ameliore la fonction chemin_optimal en backtracking pour qu'elle ait un complexité polynomiale (graph pour limiter les branches a explorer)
 
--on utilise les versions précédentes, peut etre moins justes mais plus rapides (dijkstra, glouton) pour générer le mur mais on garde le backtracking pour trouver un chemin une fois que la voie final est générée
+-on utilise les versions précédentes, peut etre moins justes mais plus rapides (dijkstra, glouton) pour générer le mur mais on garde le backtracking pour trouver un chemin une fois que la voie final est générée.
 
 -on trouve une autre manière de trouver le chemin optimal
 
@@ -28,3 +28,11 @@ la partie fusion de l'algo genetique pose probleme
 pour generer des voies implementatition d'une fonction qui cree une voie ou les prises sont ni trop eloignées ni trop proches.
 Autre idée a implementer plus tard : on crée une "courbe" qui défini la direction générale de la voie, ensuite on place des prises le long de cette courbe.
 Il ne reste que la partie backtracking pour les graphes à faire, la génération du graphe est terminée. Reste à améliorer l'heuristique en fonction de l'angle afin de distinguer les poids en fonction de la main droite ou de la main gauche.
+
+
+12/01
+idée : on modélise une position sur le mur par un 4 uplet contenant les prises sur lesquels sont chaque membre (None si le membre est dans le vide), on crée un graphe (n⁴ sommets où n es le nb de prises) de ces positions et on applique dijsktra entre la position de départ et celle d'arrivée. entre chaque position l'arete est pondéré par la difficulté du mouvement.
+pour diminuer la complexité : émonder le graphe(enlever des sommets et des aretes infaisables), appliquer a*, calculer la diff d'un move si possible en O(1), définir de prises que de pieds/ que de mains.
+la difficulté finale correspond à la moyenne/mediane des difficultés des mouvements ou la diff maximale
+voir MODEL-BASED ROUTE PLANNING AND DIFFICULTY ESTIMATION OF
+INDOOR BOULDERING PROBLEMS
